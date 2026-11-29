@@ -479,11 +479,6 @@
     "last_alerted": "\ud83e\ude94 Y6 Restore - Belleh H.",
     "summary": "\ud83e\ude94 Y6 Restore - Belleh H."
   },
-  "cr_100027096@yogasix.local": {
-    "dtstart": "20261031T073000",
-    "last_alerted": "\ud83d\udcaa Y6 Sculpt - Addyson M.",
-    "summary": "\ud83d\udcaa Y6 Sculpt - Addyson M."
-  },
   "cr_100027097@yogasix.local": {
     "dtstart": "20261107T073000",
     "last_alerted": "\ud83d\udcaa Y6 Sculpt - Addyson M.",
@@ -514,10 +509,10 @@
     "last_alerted": "\ud83d\udcaa Y6 Sculpt - Addyson M.",
     "summary": "\ud83d\udcaa Y6 Sculpt - Addyson M."
   },
-  "cr_100027147@yogasix.local": {
-    "dtstart": "20261031T090000",
-    "last_alerted": "\u26a1 Y6 Power Flow - Jennifer R.",
-    "summary": "\u26a1 Y6 Power Flow - Jennifer R."
+  "cr_100027103@yogasix.local": {
+    "dtstart": "20261219T073000",
+    "last_alerted": "\ud83d\udcaa Y6 Sculpt - Addyson M.",
+    "summary": "\ud83d\udcaa Y6 Sculpt - Addyson M."
   },
   "cr_100027149@yogasix.local": {
     "dtstart": "20261114T090000",
@@ -539,10 +534,10 @@
     "last_alerted": "\u26a1 Y6 Power Flow - Jennifer R.",
     "summary": "\u26a1 Y6 Power Flow - Jennifer R."
   },
-  "cr_100027168@yogasix.local": {
-    "dtstart": "20261031T103000",
-    "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Jennifer R.",
-    "summary": "\ud83c\udf0a Y6 Slow Flow - Jennifer R."
+  "cr_100027154@yogasix.local": {
+    "dtstart": "20261219T090000",
+    "last_alerted": "\u26a1 Y6 Power Flow - Nicole F.",
+    "summary": "\u26a1 Y6 Power Flow - Nicole F."
   },
   "cr_100027169@yogasix.local": {
     "dtstart": "20261107T103000",
@@ -573,6 +568,11 @@
     "dtstart": "20261212T103000",
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Jennifer R.",
     "summary": "\ud83c\udf0a Y6 Slow Flow - Jennifer R."
+  },
+  "cr_100027175@yogasix.local": {
+    "dtstart": "20261219T103000",
+    "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Nicole F.",
+    "summary": "\ud83c\udf0a Y6 Slow Flow - Nicole F."
   },
   "cr_100027190@yogasix.local": {
     "dtstart": "20261101T090000",
