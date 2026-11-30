@@ -574,11 +574,6 @@
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Nicole F.",
     "summary": "\ud83c\udf0a Y6 Slow Flow - Nicole F."
   },
-  "cr_100027190@yogasix.local": {
-    "dtstart": "20261101T090000",
-    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S.",
-    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S."
-  },
   "cr_100027191@yogasix.local": {
     "dtstart": "20261108T090000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Belleh H.",
@@ -609,6 +604,11 @@
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S.",
     "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S."
   },
+  "cr_100027198@yogasix.local": {
+    "dtstart": "20261220T090000",
+    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S.",
+    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S."
+  },
   "cr_100027207@yogasix.local": {
     "dtstart": "20261201T053000",
     "last_alerted": "\ud83d\udcaa Y6 Sculpt - Rachel P.",
@@ -623,11 +623,6 @@
     "dtstart": "20261215T053000",
     "last_alerted": "\ud83d\udcaa Y6 Sculpt - Rachel P.",
     "summary": "\ud83d\udcaa Y6 Sculpt - Rachel P."
-  },
-  "cr_100027466@yogasix.local": {
-    "dtstart": "20261101T163000",
-    "last_alerted": "\ud83e\ude94 Y6 Restore - Liliana M.",
-    "summary": "\ud83e\ude94 Y6 Restore - Liliana M."
   },
   "cr_100027467@yogasix.local": {
     "dtstart": "20261108T163000",
@@ -656,6 +651,11 @@
   },
   "cr_100027472@yogasix.local": {
     "dtstart": "20261213T163000",
+    "last_alerted": "\ud83e\ude94 Y6 Restore - Liliana M.",
+    "summary": "\ud83e\ude94 Y6 Restore - Liliana M."
+  },
+  "cr_100027473@yogasix.local": {
+    "dtstart": "20261220T163000",
     "last_alerted": "\ud83e\ude94 Y6 Restore - Liliana M.",
     "summary": "\ud83e\ude94 Y6 Restore - Liliana M."
   },
@@ -794,11 +794,6 @@
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f The Y6 Experience - Call to Book - Jennifer R.",
     "summary": "\ud83e\udd38\u200d\u2642\ufe0f The Y6 Experience - Call to Book - Jennifer R."
   },
-  "cr_94277980@yogasix.local": {
-    "dtstart": "20261101T103000",
-    "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Jinelle S.",
-    "summary": "\ud83c\udf0a Y6 Slow Flow - Jinelle"
-  },
   "cr_94277981@yogasix.local": {
     "dtstart": "20261108T103000",
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Belleh H.",
@@ -826,6 +821,11 @@
   },
   "cr_94277986@yogasix.local": {
     "dtstart": "20261213T103000",
+    "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Belleh H.",
+    "summary": "\ud83c\udf0a Y6 Slow Flow - Belleh H."
+  },
+  "cr_94277987@yogasix.local": {
+    "dtstart": "20261220T103000",
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Belleh H.",
     "summary": "\ud83c\udf0a Y6 Slow Flow - Belleh H."
   },
