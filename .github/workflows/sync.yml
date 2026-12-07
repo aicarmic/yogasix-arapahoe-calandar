@@ -17,11 +17,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  sync-and-deploy:
+  sync:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -66,6 +63,15 @@ jobs:
         with:
           path: 'public'
 
+  # Deploy runs as its own job: deploy-pages in the same job as the upload sometimes
+  # queried the artifact before it was registered ("No artifacts named github-pages").
+  deploy:
+    needs: sync
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: 7. Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
