@@ -349,11 +349,6 @@
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R.",
     "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R."
   },
-  "cr_100026970@yogasix.local": {
-    "dtstart": "20261112T173000",
-    "last_alerted": "\ud83c\udfaf Y6 Core - Addyson M.",
-    "summary": "\ud83c\udfaf Y6 Core - Addyson M."
-  },
   "cr_100026971@yogasix.local": {
     "dtstart": "20261119T173000",
     "last_alerted": "\ud83c\udfaf Y6 Core - Addyson M.",
@@ -373,11 +368,6 @@
     "dtstart": "20261217T173000",
     "last_alerted": "\ud83c\udfaf Y6 Core - Addyson M.",
     "summary": "\ud83c\udfaf Y6 Core - Addyson M."
-  },
-  "cr_100027006@yogasix.local": {
-    "dtstart": "20261112T190000",
-    "last_alerted": "\ud83e\ude94 Y6 Restore - Stacy K.",
-    "summary": "\ud83e\ude94 Y6 Restore - Stacy K."
   },
   "cr_100027007@yogasix.local": {
     "dtstart": "20261119T190000",
@@ -654,11 +644,6 @@
     "last_alerted": "\ud83e\ude94 Y6 Restore - Liliana M.",
     "summary": "\ud83e\ude94 Y6 Restore - Liliana M."
   },
-  "cr_101123717@yogasix.local": {
-    "dtstart": "20261112T073000",
-    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R.",
-    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R."
-  },
   "cr_101123719@yogasix.local": {
     "dtstart": "20261119T073000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R.",
@@ -683,11 +668,6 @@
     "dtstart": "20261224T073000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R.",
     "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R."
-  },
-  "cr_101123846@yogasix.local": {
-    "dtstart": "20261112T090000",
-    "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Jennifer R.",
-    "summary": "\ud83c\udf0a Y6 Slow Flow - Jennifer R."
   },
   "cr_101123847@yogasix.local": {
     "dtstart": "20261119T090000",
@@ -778,6 +758,21 @@
     "dtstart": "20261126T090000",
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Jennifer R.",
     "summary": "\ud83c\udf0a Y6 Slow Flow - Jennifer R."
+  },
+  "cr_103453215@yogasix.local": {
+    "dtstart": "20261231T073000",
+    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R.",
+    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R."
+  },
+  "cr_103453269@yogasix.local": {
+    "dtstart": "20261231T090000",
+    "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Jennifer R.",
+    "summary": "\ud83c\udf0a Y6 Slow Flow - Jennifer R."
+  },
+  "cr_104440772@yogasix.local": {
+    "dtstart": "20261231T163000",
+    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Mix: Slow Jams - Jennifer R.",
+    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Mix: Slow Jams - Jennifer R."
   },
   "cr_94277982@yogasix.local": {
     "dtstart": "20261115T103000",
