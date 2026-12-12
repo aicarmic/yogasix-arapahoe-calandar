@@ -389,11 +389,6 @@
     "last_alerted": "\ud83e\ude94 Y6 Restore - Liliana M.",
     "summary": "\ud83e\ude94 Y6 Restore - Liliana M."
   },
-  "cr_100027041@yogasix.local": {
-    "dtstart": "20261113T090000",
-    "last_alerted": "\ud83d\udcaa Y6 Sculpt - Belleh H.",
-    "summary": "\ud83d\udcaa Y6 Sculpt - Belleh H."
-  },
   "cr_100027042@yogasix.local": {
     "dtstart": "20261120T090000",
     "last_alerted": "\ud83d\udcaa Y6 Sculpt - Belleh H.",
@@ -418,11 +413,6 @@
     "dtstart": "20261218T090000",
     "last_alerted": "\ud83d\udcaa Y6 Sculpt - Belleh H.",
     "summary": "\ud83d\udcaa Y6 Sculpt - Belleh H."
-  },
-  "cr_100027054@yogasix.local": {
-    "dtstart": "20261113T103000",
-    "last_alerted": "\ud83e\ude94 Y6 Restore - Belleh H.",
-    "summary": "\ud83e\ude94 Y6 Restore - Belleh H."
   },
   "cr_100027055@yogasix.local": {
     "dtstart": "20261120T103000",
@@ -739,11 +729,6 @@
     "last_alerted": "\ud83e\ude94 Y6 Restore - Belleh H.",
     "summary": "\ud83e\ude94 Y6 Restore - Belleh H."
   },
-  "cr_101748888@yogasix.local": {
-    "dtstart": "20261113T163000",
-    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R.",
-    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R."
-  },
   "cr_101749803@yogasix.local": {
     "dtstart": "20261120T163000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Mobility - Jennifer R.",
@@ -773,6 +758,16 @@
     "dtstart": "20261231T163000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Mix: Slow Jams - Jennifer R.",
     "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Mix: Slow Jams - Jennifer R."
+  },
+  "cr_105032530@yogasix.local": {
+    "dtstart": "20270101T090000",
+    "last_alerted": "\u26a1 Y6 Power Flow - Belleh H.",
+    "summary": "\u26a1 Y6 Power Flow - Belleh H."
+  },
+  "cr_105032532@yogasix.local": {
+    "dtstart": "20270101T103000",
+    "last_alerted": "\ud83e\ude94 Y6 Restore - Belleh H.",
+    "summary": "\ud83e\ude94 Y6 Restore - Belleh H."
   },
   "cr_94277982@yogasix.local": {
     "dtstart": "20261115T103000",
