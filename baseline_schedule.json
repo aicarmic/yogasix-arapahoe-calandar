@@ -524,11 +524,6 @@
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Jennifer R.",
     "summary": "\ud83c\udf0a Y6 Slow Flow - Jennifer R."
   },
-  "cr_100027192@yogasix.local": {
-    "dtstart": "20261115T090000",
-    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S.",
-    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S."
-  },
   "cr_100027193@yogasix.local": {
     "dtstart": "20261122T090000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S.",
@@ -583,11 +578,6 @@
     "dtstart": "20261229T053000",
     "last_alerted": "\ud83d\udcaa Y6 Sculpt - Rachel P.",
     "summary": "\ud83d\udcaa Y6 Sculpt - Rachel P."
-  },
-  "cr_100027468@yogasix.local": {
-    "dtstart": "20261115T163000",
-    "last_alerted": "\ud83e\ude94 Y6 Restore - Liliana M.",
-    "summary": "\ud83e\ude94 Y6 Restore - Liliana M."
   },
   "cr_100027469@yogasix.local": {
     "dtstart": "20261122T163000",
@@ -729,6 +719,11 @@
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Jennifer R.",
     "summary": "\ud83c\udf0a Y6 Slow Flow - Jennifer R."
   },
+  "cr_102850001@yogasix.local": {
+    "dtstart": "20270103T140000",
+    "last_alerted": "\ud83d\udee0\ufe0f Workshop - 120 min ($50) - Bethany S.",
+    "summary": "\ud83d\udee0\ufe0f Workshop - 120 min ($50) - Bethany S."
+  },
   "cr_103453215@yogasix.local": {
     "dtstart": "20261231T073000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R.",
@@ -769,10 +764,20 @@
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Nicole F.",
     "summary": "\ud83c\udf0a Y6 Slow Flow - Nicole F."
   },
-  "cr_94277982@yogasix.local": {
-    "dtstart": "20261115T103000",
+  "cr_105032614@yogasix.local": {
+    "dtstart": "20270103T090000",
+    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S.",
+    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S."
+  },
+  "cr_105032639@yogasix.local": {
+    "dtstart": "20270103T103000",
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Belleh H.",
     "summary": "\ud83c\udf0a Y6 Slow Flow - Belleh H."
+  },
+  "cr_105032658@yogasix.local": {
+    "dtstart": "20270103T163000",
+    "last_alerted": "\ud83e\ude94 Y6 Restore - Liliana M.",
+    "summary": "\ud83e\ude94 Y6 Restore - Liliana M."
   },
   "cr_94277983@yogasix.local": {
     "dtstart": "20261122T103000",
