@@ -1,9 +1,4 @@
 {
-  "cr_100026290@yogasix.local": {
-    "dtstart": "20261116T090000",
-    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R.",
-    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R."
-  },
   "cr_100026291@yogasix.local": {
     "dtstart": "20261123T090000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R.",
@@ -33,11 +28,6 @@
     "dtstart": "20261228T090000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R.",
     "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R."
-  },
-  "cr_100026348@yogasix.local": {
-    "dtstart": "20261116T073000",
-    "last_alerted": "\ud83d\udcaa Y6 Sculpt - Jennifer R.",
-    "summary": "\ud83d\udcaa Y6 Sculpt - Jennifer R."
   },
   "cr_100026349@yogasix.local": {
     "dtstart": "20261123T073000",
@@ -69,11 +59,6 @@
     "last_alerted": "\ud83d\udcaa Y6 Sculpt - Jennifer R.",
     "summary": "\ud83d\udcaa Y6 Sculpt - Jennifer R."
   },
-  "cr_100026392@yogasix.local": {
-    "dtstart": "20261116T173000",
-    "last_alerted": "\u26a1 Y6 Power Flow - Liliana M.",
-    "summary": "\u26a1 Y6 Power Flow - Liliana M."
-  },
   "cr_100026393@yogasix.local": {
     "dtstart": "20261123T173000",
     "last_alerted": "\u26a1 Y6 Power Flow - Lauren K.",
@@ -103,11 +88,6 @@
     "dtstart": "20261228T173000",
     "last_alerted": "\u26a1 Y6 Power Flow - Lauren K.",
     "summary": "\u26a1 Y6 Power Flow - Lauren K."
-  },
-  "cr_100026421@yogasix.local": {
-    "dtstart": "20261116T190000",
-    "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Liliana M.",
-    "summary": "\ud83c\udf0a Y6 Slow Flow - Liliana M."
   },
   "cr_100026422@yogasix.local": {
     "dtstart": "20261123T190000",
@@ -778,6 +758,26 @@
     "dtstart": "20270103T163000",
     "last_alerted": "\ud83e\ude94 Y6 Restore - Liliana M.",
     "summary": "\ud83e\ude94 Y6 Restore - Liliana M."
+  },
+  "cr_105032732@yogasix.local": {
+    "dtstart": "20270104T073000",
+    "last_alerted": "\ud83d\udcaa Y6 Sculpt - Jennifer R.",
+    "summary": "\ud83d\udcaa Y6 Sculpt - Jennifer R."
+  },
+  "cr_105032763@yogasix.local": {
+    "dtstart": "20270104T090000",
+    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R.",
+    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R."
+  },
+  "cr_105032784@yogasix.local": {
+    "dtstart": "20270104T173000",
+    "last_alerted": "\u26a1 Y6 Power Flow - Lauren K.",
+    "summary": "\u26a1 Y6 Power Flow - Lauren K."
+  },
+  "cr_105032808@yogasix.local": {
+    "dtstart": "20270104T190000",
+    "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Lauren K.",
+    "summary": "\ud83c\udf0a Y6 Slow Flow - Lauren K."
   },
   "cr_94277983@yogasix.local": {
     "dtstart": "20261122T103000",
