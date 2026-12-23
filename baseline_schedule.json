@@ -99,11 +99,6 @@
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Lauren K.",
     "summary": "\ud83c\udf0a Y6 Slow Flow - Lauren K."
   },
-  "cr_100026447@yogasix.local": {
-    "dtstart": "20261124T090000",
-    "last_alerted": "\u26a1 Y6 Power Flow - Jennifer R.",
-    "summary": "\u26a1 Y6 Power Flow - Jennifer R."
-  },
   "cr_100026448@yogasix.local": {
     "dtstart": "20261201T090000",
     "last_alerted": "\u26a1 Y6 Power Flow - Jennifer R.",
@@ -129,11 +124,6 @@
     "last_alerted": "\u26a1 Y6 Power Flow - Jennifer R.",
     "summary": "\u26a1 Y6 Power Flow - Jennifer R."
   },
-  "cr_100026484@yogasix.local": {
-    "dtstart": "20261124T103000",
-    "last_alerted": "\ud83e\ude94 Y6 Restore - Jennifer R.",
-    "summary": "\ud83e\ude94 Y6 Restore - Jennifer R."
-  },
   "cr_100026486@yogasix.local": {
     "dtstart": "20261201T103000",
     "last_alerted": "\ud83e\ude94 Y6 Restore - Jennifer R.",
@@ -158,11 +148,6 @@
     "dtstart": "20261229T103000",
     "last_alerted": "\ud83e\ude94 Y6 Restore - Jennifer R.",
     "summary": "\ud83e\ude94 Y6 Restore - Jennifer R."
-  },
-  "cr_100026522@yogasix.local": {
-    "dtstart": "20261124T173000",
-    "last_alerted": "\ud83d\udcaa Y6 Sculpt - Rachel P.",
-    "summary": "\ud83d\udcaa Y6 Sculpt - Rachel P."
   },
   "cr_100026524@yogasix.local": {
     "dtstart": "20261201T173000",
@@ -729,8 +714,18 @@
     "last_alerted": "\ud83d\udcaa Y6 Sculpt - Rachel P.",
     "summary": "\ud83d\udcaa Y6 Sculpt - Rachel P."
   },
+  "cr_105033099@yogasix.local": {
+    "dtstart": "20270112T053000",
+    "last_alerted": "\ud83d\udcaa Y6 Sculpt - Rachel P.",
+    "summary": "\ud83d\udcaa Y6 Sculpt - Rachel P."
+  },
   "cr_105033171@yogasix.local": {
     "dtstart": "20270105T090000",
+    "last_alerted": "\u26a1 Y6 Power Flow - Jennifer R.",
+    "summary": "\u26a1 Y6 Power Flow - Jennifer R."
+  },
+  "cr_105033172@yogasix.local": {
+    "dtstart": "20270112T090000",
     "last_alerted": "\u26a1 Y6 Power Flow - Jennifer R.",
     "summary": "\u26a1 Y6 Power Flow - Jennifer R."
   },
@@ -739,13 +734,28 @@
     "last_alerted": "\ud83e\ude94 Y6 Restore - Jennifer R.",
     "summary": "\ud83e\ude94 Y6 Restore - Jennifer R."
   },
+  "cr_105033231@yogasix.local": {
+    "dtstart": "20270112T103000",
+    "last_alerted": "\ud83e\ude94 Y6 Restore - Jennifer R.",
+    "summary": "\ud83e\ude94 Y6 Restore - Jennifer R."
+  },
   "cr_105033243@yogasix.local": {
     "dtstart": "20270105T173000",
     "last_alerted": "\ud83d\udcaa Y6 Sculpt - Rachel P.",
     "summary": "\ud83d\udcaa Y6 Sculpt - Rachel P."
   },
+  "cr_105033244@yogasix.local": {
+    "dtstart": "20270112T173000",
+    "last_alerted": "\ud83d\udcaa Y6 Sculpt - Rachel P.",
+    "summary": "\ud83d\udcaa Y6 Sculpt - Rachel P."
+  },
   "cr_105033257@yogasix.local": {
     "dtstart": "20270105T190000",
+    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Mobility - Addyson M.",
+    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Mobility - Addyson M."
+  },
+  "cr_105033258@yogasix.local": {
+    "dtstart": "20270112T190000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Mobility - Addyson M.",
     "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Mobility - Addyson M."
   },
@@ -823,16 +833,6 @@
     "dtstart": "20261227T103000",
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Belleh H.",
     "summary": "\ud83c\udf0a Y6 Slow Flow - Belleh H."
-  },
-  "cr_99491720@yogasix.local": {
-    "dtstart": "20261124T053000",
-    "last_alerted": "\ud83d\udcaa Y6 Sculpt - Rachel P.",
-    "summary": "\ud83d\udcaa Y6 Sculpt - Rachel P."
-  },
-  "cr_99745058@yogasix.local": {
-    "dtstart": "20261124T190000",
-    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Mobility - Addyson M.",
-    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Mobility - Addyson M."
   },
   "cr_99745059@yogasix.local": {
     "dtstart": "20261201T190000",
