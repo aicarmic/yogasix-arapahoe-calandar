@@ -369,11 +369,6 @@
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Jennifer R.",
     "summary": "\ud83c\udf0a Y6 Slow Flow - Jennifer R."
   },
-  "cr_100027194@yogasix.local": {
-    "dtstart": "20261129T090000",
-    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S.",
-    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S."
-  },
   "cr_100027195@yogasix.local": {
     "dtstart": "20261206T090000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S.",
@@ -418,11 +413,6 @@
     "dtstart": "20261229T053000",
     "last_alerted": "\ud83d\udcaa Y6 Sculpt - Rachel P.",
     "summary": "\ud83d\udcaa Y6 Sculpt - Rachel P."
-  },
-  "cr_100027470@yogasix.local": {
-    "dtstart": "20261129T163000",
-    "last_alerted": "\ud83e\ude94 Y6 Restore - Amy V.",
-    "summary": "\ud83e\ude94 Y6 Restore - Amy V."
   },
   "cr_100027471@yogasix.local": {
     "dtstart": "20261206T163000",
@@ -514,6 +504,11 @@
     "last_alerted": "\ud83d\udee0\ufe0f Workshop - 120 min ($50) - Bethany S.",
     "summary": "\ud83d\udee0\ufe0f Workshop - 120 min ($50) - Bethany S."
   },
+  "cr_103154865@yogasix.local": {
+    "dtstart": "20270117T140000",
+    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Private Class (60 min) - Jennifer R.",
+    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Private Class (60 min) - Jennifer R."
+  },
   "cr_103453215@yogasix.local": {
     "dtstart": "20261231T073000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Jennifer R.",
@@ -599,6 +594,11 @@
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S.",
     "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S."
   },
+  "cr_105032616@yogasix.local": {
+    "dtstart": "20270117T090000",
+    "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S.",
+    "summary": "\ud83e\udd38\u200d\u2642\ufe0f Y6 Signature Hot - Bethany S."
+  },
   "cr_105032639@yogasix.local": {
     "dtstart": "20270103T103000",
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Belleh H.",
@@ -609,6 +609,11 @@
     "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Belleh H.",
     "summary": "\ud83c\udf0a Y6 Slow Flow - Belleh H."
   },
+  "cr_105032641@yogasix.local": {
+    "dtstart": "20270117T103000",
+    "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Belleh H.",
+    "summary": "\ud83c\udf0a Y6 Slow Flow - Belleh H."
+  },
   "cr_105032658@yogasix.local": {
     "dtstart": "20270103T163000",
     "last_alerted": "\ud83e\ude94 Y6 Restore - Liliana M.",
@@ -616,6 +621,11 @@
   },
   "cr_105032659@yogasix.local": {
     "dtstart": "20270110T163000",
+    "last_alerted": "\ud83e\ude94 Y6 Restore - Liliana M.",
+    "summary": "\ud83e\ude94 Y6 Restore - Liliana M."
+  },
+  "cr_105032660@yogasix.local": {
+    "dtstart": "20270117T163000",
     "last_alerted": "\ud83e\ude94 Y6 Restore - Liliana M.",
     "summary": "\ud83e\ude94 Y6 Restore - Liliana M."
   },
@@ -818,11 +828,6 @@
     "dtstart": "20261227T120000",
     "last_alerted": "\ud83e\udd38\u200d\u2642\ufe0f Private Class (60 min) - Jennifer R.",
     "summary": "\ud83e\udd38\u200d\u2642\ufe0f Private Class (60 min) - Jennifer R."
-  },
-  "cr_94277984@yogasix.local": {
-    "dtstart": "20261129T103000",
-    "last_alerted": "\ud83c\udf0a Y6 Slow Flow - Belleh H.",
-    "summary": "\ud83c\udf0a Y6 Slow Flow - Belleh H."
   },
   "cr_94277985@yogasix.local": {
     "dtstart": "20261206T103000",
